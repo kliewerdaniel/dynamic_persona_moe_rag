@@ -1,0 +1,9 @@
+# Global system parameters
+
+max_iterations:  # Maximum number of iterations for the pipeline
+
+batch_size:  # Batch size for processing
+
+log_level:  # Logging level (DEBUG, INFO, etc.)
+
+enable_caching:  # Whether to enable caching

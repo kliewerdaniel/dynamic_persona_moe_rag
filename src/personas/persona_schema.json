@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "persona_id": {
+      "type": "string",
+      "description": "Unique identifier for the persona"
+    },
+    "traits": {
+      "type": "object",
+      "patternProperties": {
+        "^.*$": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9,
+          "description": "Trait value between 1 and 9"
+        }
+      },
+      "description": "Object containing trait names as keys and numeric values 1-9 as values"
+    },
+    "expertise": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Array of strings representing areas of expertise"
+    },
+    "activation_cost": {
+      "type": "number",
+      "description": "Float representing the cost to activate this persona"
+    },
+    "historical_performance": {
+      "type": "object",
+      "description": "Object containing historical performance metrics"
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Object containing additional metadata"
+    }
+  },
+  "required": ["persona_id", "traits", "expertise", "activation_cost", "historical_performance", "metadata"]
+}

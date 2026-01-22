@@ -1,0 +1,9 @@
+# Pruning and promotion thresholds
+
+pruning_threshold:  # Threshold for pruning personas
+
+promotion_threshold:  # Threshold for promoting personas
+
+demotion_threshold:  # Threshold for demoting personas
+
+activation_threshold:  # Threshold for activating personas

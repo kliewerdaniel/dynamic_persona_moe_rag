@@ -1,0 +1,9 @@
+# Local model configuration
+
+model_name:  # Name of the Ollama model to use
+
+temperature:  # Temperature for generation
+
+max_tokens:  # Maximum tokens to generate
+
+api_endpoint:  # Ollama API endpoint (usually localhost)
